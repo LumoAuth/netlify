@@ -55,7 +55,7 @@ A Team Owner does these steps.
    netlify env:set EXTENSION_ENCRYPTION_KEY "$(openssl rand -hex 32)" --secret --context production --scope functions
    ```
 
-3. In Netlify, open **Extensions → Created by your team → Create an extension** and choose the project. Select the scopes to read and write environment variables and projects.
+3. In Netlify, open **Extensions → Created by your team → Create an extension** and choose the project. Select these permission scopes and no others: **Site** (Read) and **Environment variable** (Read, Write and Delete).
 4. Copy the slug that Netlify shows into `extension.yaml`, commit, and deploy again.
 5. Install the extension on your own team and test it with a project. A private extension is visible to your team only.
 6. Make it public when it works. A public extension cannot become private again. To appear in Netlify's directory, apply to the technology partner program with `assets/logo.png` and `details.md`.
