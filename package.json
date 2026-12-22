@@ -1,0 +1,50 @@
+{
+  "name": "@lumoauth/netlify-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Netlify extension that adds LumoAuth sign-in and access control to Netlify projects",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": {
+    "node": ">=20.12.2"
+  },
+  "scripts": {
+    "build": "netlify-extension build",
+    "dev": "netlify-extension dev",
+    "dev:open": "netlify-extension dev --open",
+    "typecheck": "tsc -p tsconfig.backend.json && tsc -p tsconfig.ui.json && tsc -p tsconfig.templates.json",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@netlify/functions": "^6.0.2",
+    "@netlify/sdk": "^5.0.6",
+    "@tanstack/react-query": "^5.62.1",
+    "@trpc/client": "^11.4.3",
+    "@trpc/react-query": "^11.4.3",
+    "@trpc/server": "^11.4.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@lumoauth/agent": "^2.0.0",
+    "@lumoauth/client": "^2.0.0",
+    "@lumoauth/mcp": "^2.0.1",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@netlify/netlify-plugin-netlify-extension": "^1.2.4",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "jose": "^6.0.0",
+    "netlify-cli": "^27.12.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.19",
+    "vitest": "^3.2.4",
+    "zod4": "npm:zod@^4.6.7"
+  }
+}

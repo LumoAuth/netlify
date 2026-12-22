@@ -1,0 +1,9 @@
+config:
+  # Replace with the published slug (it gets a prefix when you create the extension in Netlify).
+  slug: lumoauth
+  name: LumoAuth
+  description: Add sign-in, roles and access rules to your Netlify projects, ready for AI-built apps.
+  ui:
+    surfaces:
+      - extension-team-configuration
+      - extension-top-level-site-configuration
