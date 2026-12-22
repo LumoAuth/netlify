@@ -48,7 +48,13 @@ It deletes the applications, rules, agent and MCP server that it made. The permi
 
 A Team Owner does these steps.
 
-1. Put this folder in a Git repository and create a Netlify project from it. The project hosts the settings pages and the functions.
+1. Put this folder in a Git repository and create a Netlify project from it. The project hosts the settings pages and the functions. Then turn off project protection for its production deploy. Netlify must be able to read the project without a login. This command must print `sdkVersion`, not a login page:
+
+   ```bash
+   curl https://<your-project>.netlify.app/manifest.json
+   ```
+
+   If Netlify says that the extension is deprecated and mentions SDK v2, check this first.
 2. Set the encryption key in that project. Keep a copy: without it, every team must connect again.
 
    ```bash
