@@ -95,7 +95,7 @@ export const TeamConfiguration = () => {
       {connections.error && <Alert type="error">{connections.error.message}</Alert>}
       {added && (
         <Alert type="success" onClose={() => setAdded(null)}>
-          {added} is connected. Now open a project, go to its LumoAuth settings and add sign-in.
+          {added} is connected. Now open a project and select LumoAuth in the navigation of the project. Add sign-in there.
         </Alert>
       )}
       {list.length > 0 && (

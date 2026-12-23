@@ -33,9 +33,9 @@ An API key lets the extension set up LumoAuth for you. Create it in the LumoAuth
 
 1. Install the extension for your team.
 2. In the team settings, open **Extensions → LumoAuth** and connect your organization.
-3. Open a project, go to its LumoAuth settings, choose what you are building and select **Set up LumoAuth**.
+3. Open a project and select **LumoAuth** in the navigation of the project. Choose what you are building and select **Set up LumoAuth**.
 4. Copy the prompt and paste it into **Agent Runs**.
-5. Deploy the project. Sign up in your app, then give yourself the admin role in the LumoAuth settings of the project.
+5. Deploy the project. Sign up in your app, then give yourself the admin role on the **LumoAuth** page of the project.
 
 ## Environment variables
 
