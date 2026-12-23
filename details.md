@@ -20,7 +20,7 @@ Next.js, TanStack Start, React with Vite, React Router, Vue, SvelteKit, Astro an
 
 You need a LumoAuth organization. You can [create one](https://app.lumoauth.dev/register).
 
-An API key lets the extension set up LumoAuth for you. Create it in the LumoAuth portal under **Settings → API keys**. Without a key, you create the application in LumoAuth and enter its client ID. The [pricing page](https://docs.lumoauth.dev/pricing-matrix) shows which plans include the Admin API.
+An API key lets the extension set up LumoAuth for you. Create it in the LumoAuth portal under **Developer tools → API keys**. Without a key, you create the application in LumoAuth and enter its client ID. The [pricing page](https://docs.lumoauth.dev/pricing-matrix) shows which plans include the Admin API.
 
 | Scopes of the API key | Needed for |
 |---|---|

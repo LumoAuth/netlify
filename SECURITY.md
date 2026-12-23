@@ -8,7 +8,7 @@ Send an email to [security@lumoauth.dev](mailto:security@lumoauth.dev). If this 
 
 Tell us what an attacker could do, and give us the steps to repeat the problem. The version or commit that you tested also helps. Please leave out real API keys, tokens and personal data.
 
-If you think that one of your own LumoAuth API keys has leaked, do not wait for our answer. Revoke the key in the LumoAuth portal under **Settings → API keys**, then connect the organization again with a new key.
+If you think that one of your own LumoAuth API keys has leaked, do not wait for our answer. Revoke the key in the LumoAuth portal under **Developer tools → API keys**, then connect the organization again with a new key.
 
 ## Supported versions
 

@@ -136,7 +136,7 @@ export const TeamConfiguration = () => {
             helpText={
               <span>
                 With a key, the extension creates the applications, roles and rules for you. Create it in LumoAuth under
-                Settings, API keys, with the scopes <code>admin:clients:read</code> and <code>admin:clients:write</code>.
+                Developer tools, API keys, with the scopes <code>admin:clients:read</code> and <code>admin:clients:write</code>.
                 Add the read and write scopes of <code>admin:permissions</code>, <code>admin:roles</code>,{" "}
                 <code>admin:abac</code> and <code>admin:agents</code> for access control. The key is stored encrypted.
                 Leave it empty to enter client IDs yourself.
