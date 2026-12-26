@@ -22,7 +22,7 @@ const nextSignIn = () => `Use \`@lumoauth/nextjs\` (version 2) and \`@lumoauth/c
    \`\`\`ts
    import { lumoAuthMiddleware } from "@lumoauth/nextjs/server";
    export default lumoAuthMiddleware({ protect: ["/dashboard/:path*"] });
-   export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\\\..*).*)"] };
+   export const config = { matcher: ["/((?!_next/static|_next/image).*)"] };
    \`\`\`
 
 3. A client component \`app/providers.tsx\` that wraps \`{children}\` in \`<LumoAuthNextProvider domain orgId clientId afterSignOutUrl="/">\` from \`@lumoauth/nextjs\`, with the three NEXT_PUBLIC_ variables. Use it in \`app/layout.tsx\`.
